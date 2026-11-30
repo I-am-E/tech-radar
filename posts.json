@@ -1,5 +1,45 @@
 [
   {
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+    "date": "2026-11-30",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+  },
+  {
+    "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+    "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+    "date": "2026-11-30",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/"
+  },
+  {
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Pred",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot c",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+  },
+  {
+    "title": "AI learns from us. How can we learn from AI?",
+    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and th",
+    "date": "2026-11-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+  },
+  {
     "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
     "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
     "date": "2026-11-29",
@@ -438,45 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/"
-  },
-  {
-    "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-    "summary": "GLP-1 drugs could cut food demand enough to free farmland larger than Italy.",
-    "date": "2026-11-22",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/"
-  },
-  {
-    "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-    "summary": "Director Takashi Yamazaki ups the ante by pitting Godzilla against one of the monster's greatest foes",
-    "date": "2026-11-22",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/"
-  },
-  {
-    "title": "“Race realism” isn’t realistic—and it isn’t good science",
-    "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-    "date": "2026-11-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/"
-  },
-  {
-    "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-    "summary": "FCC preempts state rules that require AT&#038;T to keep offering home phone service.",
-    "date": "2026-11-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/"
-  },
-  {
-    "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-    "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-    "date": "2026-11-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/"
   }
 ]
