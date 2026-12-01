@@ -1,5 +1,77 @@
 [
   {
+    "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+    "summary": "\"We made our accounting folks extremely ecstatic.\"",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+  },
+  {
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+  },
+  {
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+  },
+  {
+    "title": "Apple launches its first (RED) products in three years",
+    "summary": "(RED) Apple products return for World AIDS day.",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+  },
+  {
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+  },
+  {
+    "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+    "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/"
+  },
+  {
+    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+    "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+    "date": "2026-12-01",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+  },
+  {
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Uni",
+    "date": "2026-12-01",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+  },
+  {
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a math",
+    "date": "2026-12-01",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+  },
+  {
     "title": "OpenAI says Apple is trying to crush its hardware ambitions",
     "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
     "date": "2026-11-30",
@@ -406,77 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/11/amazon-fights-delivery-protection-act-by-putting-stickers-on-its-packages/"
-  },
-  {
-    "title": "Reports: Russia may launch nuclear weapon into orbit as soon as next month",
-    "summary": "A nuclear detonation in space \"could cause rapid and sudden loss or degradation of thousands of satellites.\"",
-    "date": "2026-11-24",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/11/russia-may-launch-a-nuclear-armed-satellite-far-sooner-than-we-thought/"
-  },
-  {
-    "title": "Marvel crams every superhero ever into Avengers: Doomsday final trailer",
-    "summary": "\"All of you have lived stolen lives. But now you must give them back.\"",
-    "date": "2026-11-24",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/11/marvel-crams-every-superhero-ever-into-avengers-doomsday-final-trailer/"
-  },
-  {
-    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient ",
-    "date": "2026-11-24",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
-  },
-  {
-    "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-    "summary": "Board says senior government officials confirmed Huang is \"no national security risk.\"",
-    "date": "2026-11-23",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
-  },
-  {
-    "title": "F1 in Las Vegas: You've never seen an F1 race like this before",
-    "summary": "There were 352 position changes, including 35 for the lead.",
-    "date": "2026-11-23",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/11/f1-in-las-vegas-youve-never-seen-an-f1-race-like-this-before/"
-  },
-  {
-    "title": "Tri-screen portable monitors aren’t for the faint of heart",
-    "summary": "Three extra screens boost multitasking but can distract and overwhelm.",
-    "date": "2026-11-23",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/11/a-triple-screen-portable-monitor-means-more-pixels-and-more-bulk/"
-  },
-  {
-    "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-    "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-    "date": "2026-11-23",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/"
-  },
-  {
-    "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evalua",
-    "date": "2026-11-23",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/"
-  },
-  {
-    "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-    "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an e",
-    "date": "2026-11-23",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/"
   }
 ]
