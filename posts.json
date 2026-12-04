@@ -1,5 +1,45 @@
 [
   {
+    "title": "Record-breaking El Niño could wreak havoc well into 2027",
+    "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+    "date": "2026-12-04",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
+  },
+  {
+    "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+    "summary": "Help yourself to prizes by helping us raise money for good causes.",
+    "date": "2026-12-04",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
+  },
+  {
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is o",
+    "date": "2026-12-04",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+  },
+  {
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest st",
+    "date": "2026-12-04",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+  },
+  {
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, ",
+    "date": "2026-12-04",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+  },
+  {
     "title": "The NSA's six steps to prepare for post-quantum cryptography",
     "summary": "Preparing for quantum-safe encryption means securing today's systems.",
     "date": "2026-12-04",
@@ -438,45 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/"
-  },
-  {
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review hon",
-    "date": "2026-11-27",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
-  },
-  {
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open fo",
-    "date": "2026-11-27",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
-  },
-  {
-    "title": "How cutting-edge prosthetics can help probe the human mind",
-    "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own e",
-    "date": "2026-11-27",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
-  },
-  {
-    "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-    "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-    "date": "2026-11-26",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/"
-  },
-  {
-    "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left h",
-    "date": "2026-11-26",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/"
   }
 ]
