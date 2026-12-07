@@ -1,5 +1,61 @@
 [
   {
+    "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+    "summary": "The new GT-S is more performance-focused than the Grand Touring.",
+    "date": "2026-12-07",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/"
+  },
+  {
+    "title": "A love letter to arcades: How I helped make Arcade Dreams",
+    "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+    "date": "2026-12-07",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
+  },
+  {
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+    "date": "2026-12-07",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+  },
+  {
+    "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+    "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+    "date": "2026-12-07",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+  },
+  {
+    "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+    "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+    "date": "2026-12-07",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/"
+  },
+  {
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each t",
+    "date": "2026-12-07",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. ",
+    "date": "2026-12-07",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
     "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
     "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
     "date": "2026-12-06",
@@ -422,61 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-  },
-  {
-    "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-    "summary": "\"We made our accounting folks extremely ecstatic.\"",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
-  },
-  {
-    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-    "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-  },
-  {
-    "title": "China’s new export rules may block US access to robotics hardware",
-    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-  },
-  {
-    "title": "Apple launches its first (RED) products in three years",
-    "summary": "(RED) Apple products return for World AIDS day.",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
-  },
-  {
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-  },
-  {
-    "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-    "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/"
-  },
-  {
-    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-    "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-    "date": "2026-12-01",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
   }
 ]
