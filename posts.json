@@ -1,5 +1,69 @@
 [
   {
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+  },
+  {
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "summary": "Alleged tampering went on for 5 years.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
+  },
+  {
+    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+    "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+  },
+  {
+    "title": "California orders wireless carriers to publish accurate signal strength maps",
+    "summary": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
+  },
+  {
+    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+  },
+  {
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+  },
+  {
+    "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+    "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/"
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly dif",
+    "date": "2026-12-08",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+  },
+  {
     "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
     "summary": "The new GT-S is more performance-focused than the Grand Touring.",
     "date": "2026-12-07",
@@ -414,69 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
-  },
-  {
-    "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-    "summary": "New features are rolling out on Android starting today.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
-  },
-  {
-    "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-    "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
-  },
-  {
-    "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-    "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
-  },
-  {
-    "title": "Building the next cognitive network",
-    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. B",
-    "date": "2026-12-02",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-  },
-  {
-    "title": "The Download: AI’s impacts on cryptography and medicine",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wi",
-    "date": "2026-12-02",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
-  },
-  {
-    "title": "Securing the enterprise with AI detection and response",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look ",
-    "date": "2026-12-02",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI a",
-    "date": "2026-12-02",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-  },
-  {
-    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among",
-    "date": "2026-12-02",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
   }
 ]
