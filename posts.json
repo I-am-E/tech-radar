@@ -1,5 +1,53 @@
 [
   {
+    "title": "The EV market isn't getting a fair shake in America",
+    "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/"
+  },
+  {
+    "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+    "summary": "These have a few neat tricks, but none are worth the price of admission.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/"
+  },
+  {
+    "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+    "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+    "date": "2026-12-08",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/"
+  },
+  {
+    "title": "Energy Systems for the Future",
+    "summary": "Fresh technology signal.",
+    "date": "2026-12-08",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+  },
+  {
+    "title": "The Download: The retro tech revival and AI’s communication problem",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used t",
+    "date": "2026-12-08",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+  },
+  {
+    "title": "Why nostalgia and retro tech went mainstream this year",
+    "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by ti",
+    "date": "2026-12-08",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+  },
+  {
     "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
     "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
     "date": "2026-12-08",
@@ -430,53 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-  },
-  {
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior ",
-    "date": "2026-12-03",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
-  },
-  {
-    "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-    "summary": "The FAA head flagged a tech issue without committing to a better process.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
-  },
-  {
-    "title": "German company sets its sights on super heavy rocket after historic launch",
-    "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
-  },
-  {
-    "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-    "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
-  },
-  {
-    "title": "Making cement in seconds just needs a really big microwave",
-    "summary": "Approach can also recycle material from ground-up concrete.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
-  },
-  {
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-    "date": "2026-12-02",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
   }
 ]
