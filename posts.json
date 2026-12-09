@@ -1,5 +1,53 @@
 [
   {
+    "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+    "summary": "Review calls emissions an “indisputable danger to human health.”",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+  },
+  {
+    "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+    "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+  },
+  {
+    "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+    "summary": "And what do you need if you want to join in on the fun?",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
+  },
+  {
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its le",
+    "date": "2026-12-09",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
+  {
+    "title": "Fraud prevention as a catalyst for growth",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants ",
+    "date": "2026-12-09",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+  },
+  {
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatia",
+    "date": "2026-12-09",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+  },
+  {
     "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
     "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
     "date": "2026-12-09",
@@ -430,53 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
-  },
-  {
-    "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-    "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
-  },
-  {
-    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-    "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
-  },
-  {
-    "title": "Rethinking governance for AI at scale",
-    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine disp",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-  },
-  {
-    "title": "Building for two complementary modes of AI work",
-    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies ",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-  },
-  {
-    "title": "The Download: A renewables power couple and encryption alarm bells",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
-  },
-  {
-    "title": "Here's what we know about China's recent test of a space weapon",
-    "summary": "The test unfolded several hundred miles above Earth in late October.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
   }
 ]
