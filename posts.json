@@ -1,5 +1,77 @@
 [
   {
+    "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+    "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+  },
+  {
+    "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+    "summary": "Microsoft hands migration control to IT administrators.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+  },
+  {
+    "title": "US government loosens block on wind power approvals",
+    "summary": "The recent infrastructure law may be driving the approvals.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/"
+  },
+  {
+    "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+    "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+  },
+  {
+    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+  },
+  {
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+  },
+  {
+    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+    "summary": "NYT wants all Grok models trained on its articles destroyed.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+  },
+  {
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+    "date": "2026-12-09",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile ",
+    "date": "2026-12-09",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+  },
+  {
     "title": "The EV market isn't getting a fair shake in America",
     "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
     "date": "2026-12-08",
@@ -406,77 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
-  },
-  {
-    "title": "Our 24 favorite Michael Caine performances",
-    "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
-  },
-  {
-    "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-    "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
-  },
-  {
-    "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-    "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
-  },
-  {
-    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
-  },
-  {
-    "title": "How new materials can beat copper for internal chip wiring",
-    "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
-  },
-  {
-    "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-    "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/"
-  },
-  {
-    "title": "Professor says West Point fired him for challenging climate science censorship",
-    "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-    "date": "2026-12-03",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/"
-  },
-  {
-    "title": "How renewables can work together for cheaper power",
-    "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and ",
-    "date": "2026-12-03",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
-  },
-  {
-    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissin",
-    "date": "2026-12-03",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
   }
 ]
