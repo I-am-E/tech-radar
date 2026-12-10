@@ -1,5 +1,69 @@
 [
   {
+    "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+    "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+  },
+  {
+    "title": "Microsoft finally addresses years of complaints about Windows Search",
+    "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+  },
+  {
+    "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+    "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+  },
+  {
+    "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+    "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/"
+  },
+  {
+    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+    "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+  },
+  {
+    "title": "Google will spin up quantum computer at MIT in 2028",
+    "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+  },
+  {
+    "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+    "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
+  },
+  {
+    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+    "summary": "Has the sleeping giant of the US space industry finally awoken?",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+  },
+  {
     "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
     "summary": "Review calls emissions an “indisputable danger to human health.”",
     "date": "2026-12-09",
@@ -414,69 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-  },
-  {
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest st",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-  },
-  {
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, ",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-  },
-  {
-    "title": "The NSA's six steps to prepare for post-quantum cryptography",
-    "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
-  },
-  {
-    "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-    "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
-  },
-  {
-    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-    "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-  },
-  {
-    "title": "Two intact royal tombs discovered in Guatemalan jungle",
-    "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
-  },
-  {
-    "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-    "summary": "Happy Rocky Day!",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/"
-  },
-  {
-    "title": "Google gives Googlebook OS some much-needed attention in big December update",
-    "summary": "Google is addressing several notable pain points in its new laptop OS.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
   }
 ]
