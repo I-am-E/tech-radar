@@ -1,5 +1,93 @@
 [
   {
+    "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+    "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+  },
+  {
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  {
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "summary": "Panos Panay hints at smart glasses and various form factors.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+  },
+  {
+    "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+    "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
+  },
+  {
+    "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+    "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
+  },
+  {
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+  },
+  {
+    "title": "The 2027 Rivian R2 more than lives up to the hype",
+    "summary": "The electric midsize SUV goes right to the head of the pack.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/"
+  },
+  {
+    "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+    "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+  },
+  {
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+  },
+  {
+    "title": "The EV transition is coming. What happens to gas stations?",
+    "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have ",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+  },
+  {
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation wit",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+  },
+  {
     "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
     "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
     "date": "2026-12-10",
@@ -390,93 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-  },
-  {
-    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-    "summary": "LA used 100+ people and 2 helicopters in search for man.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
-  },
-  {
-    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-    "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
-  },
-  {
-    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-    "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
-  },
-  {
-    "title": "Chrome will stop trusting popular HTTPS certificates in March",
-    "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
-  },
-  {
-    "title": "Ars Live: How to make sure AI benefits society",
-    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-  },
-  {
-    "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-    "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
-  },
-  {
-    "title": "The European Space Agency is seeking its own human spaceflight program",
-    "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
-  },
-  {
-    "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-    "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
-  },
-  {
-    "title": "Record-breaking El Niño could wreak havoc well into 2027",
-    "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
-  },
-  {
-    "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-    "summary": "Help yourself to prizes by helping us raise money for good causes.",
-    "date": "2026-12-04",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
-  },
-  {
-    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is o",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
   }
 ]
