@@ -1,5 +1,61 @@
 [
   {
+    "title": "Mosquitoes seem to have a taste for people who party hard",
+    "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/"
+  },
+  {
+    "title": "We may have spotted the first exomoons",
+    "summary": "We're not sure if the planet they're orbiting orbits a star.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/"
+  },
+  {
+    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+    "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+  },
+  {
+    "title": "The passport data of world leaders was exposed by flaws in border systems",
+    "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+    "date": "2026-12-11",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+  },
+  {
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+  },
+  {
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is no",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+  },
+  {
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of do",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+  },
+  {
     "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
     "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
     "date": "2026-12-11",
@@ -422,61 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/"
-  },
-  {
-    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each t",
-    "date": "2026-12-07",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. ",
-    "date": "2026-12-07",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-  },
-  {
-    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
-    "date": "2026-12-06",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
-  },
-  {
-    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-    "date": "2026-12-06",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
-  },
-  {
-    "title": "US official: China tested a new kind of space weapon nobody else has",
-    "summary": "\"China appears to have done something the United States has not done.\"",
-    "date": "2026-12-05",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
-  },
-  {
-    "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-    "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-    "date": "2026-12-05",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
-  },
-  {
-    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-    "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-    "date": "2026-12-05",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
   }
 ]

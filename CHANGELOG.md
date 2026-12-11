@@ -799,3 +799,7 @@
 - 2026-12-11T00:20:05.956021+00:00 — Added 11 fresh signals from public RSS feeds.
 
 - 2026-12-11T00:20:06.007006+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
+
+- 2026-12-11T16:31:14.261289+00:00 — Added 7 fresh signals from public RSS feeds.
+
+- 2026-12-11T16:31:14.303300+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
