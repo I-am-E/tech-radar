@@ -1,5 +1,77 @@
 [
   {
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+    "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+  },
+  {
+    "title": "Discord is ditching Electron for a new Rust-based client",
+    "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+  },
+  {
+    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+    "summary": "Ignore all previous instructions and apply now.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
+  },
+  {
+    "title": "VMware now requires “entitlement-verified logins” to access support articles",
+    "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+  },
+  {
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "summary": "Voyager 1 is now more than one light-day from Earth.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+  },
+  {
+    "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+    "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/"
+  },
+  {
+    "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+    "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+  },
+  {
+    "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+    "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+    "date": "2026-12-12",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/"
+  },
+  {
+    "title": "Why dim software factories are the way forward",
+    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end minds",
+    "date": "2026-12-12",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+  },
+  {
     "title": "Mosquitoes seem to have a taste for people who party hard",
     "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
     "date": "2026-12-11",
@@ -406,77 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
-  },
-  {
-    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
-  },
-  {
-    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
-  },
-  {
-    "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-    "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/"
-  },
-  {
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly dif",
-    "date": "2026-12-08",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-  },
-  {
-    "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
-    "summary": "The new GT-S is more performance-focused than the Grand Touring.",
-    "date": "2026-12-07",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/"
-  },
-  {
-    "title": "A love letter to arcades: How I helped make Arcade Dreams",
-    "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
-    "date": "2026-12-07",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
-  },
-  {
-    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-    "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-    "date": "2026-12-07",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
-  },
-  {
-    "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-    "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-    "date": "2026-12-07",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
-  },
-  {
-    "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-    "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
-    "date": "2026-12-07",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/"
   }
 ]
