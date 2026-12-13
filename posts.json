@@ -1,5 +1,21 @@
 [
   {
+    "title": "For sale: Custom space program, ready to launch",
+    "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+    "date": "2026-12-13",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+  },
+  {
+    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+    "summary": "95,000 pages: A transcription odyssey.",
+    "date": "2026-12-13",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+  },
+  {
     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
     "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
     "date": "2026-12-12",
@@ -462,21 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
-  },
-  {
-    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-    "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
-  },
-  {
-    "title": "California orders wireless carriers to publish accurate signal strength maps",
-    "summary": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
   }
 ]
