@@ -1,5 +1,93 @@
 [
   {
+    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+    "summary": "The NemesIIS fallout is still very much in play.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+  },
+  {
+    "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+    "summary": "\"The booster is meant to land with tiny residuals.\"",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+  },
+  {
+    "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+    "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+  },
+  {
+    "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+    "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/"
+  },
+  {
+    "title": "The looming shortage of astronaut transportation is no longer theoretical",
+    "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+  },
+  {
+    "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+    "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+  },
+  {
+    "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+    "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/"
+  },
+  {
+    "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+    "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/"
+  },
+  {
+    "title": "The AI clone economy",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (t",
+    "date": "2026-12-15",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+  },
+  {
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay",
+    "date": "2026-12-15",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+  },
+  {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview ",
+    "date": "2026-12-15",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+  },
+  {
     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
     "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
     "date": "2026-12-13",
@@ -390,93 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
-  },
-  {
-    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-    "date": "2026-12-09",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-  },
-  {
-    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-    "summary": "NYT wants all Grok models trained on its articles destroyed.",
-    "date": "2026-12-09",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-  },
-  {
-    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-    "date": "2026-12-09",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
-  },
-  {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile ",
-    "date": "2026-12-09",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-  },
-  {
-    "title": "The EV market isn't getting a fair shake in America",
-    "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/"
-  },
-  {
-    "title": "Unistellar Envision review: Smart binoculars at a stupid price",
-    "summary": "These have a few neat tricks, but none are worth the price of admission.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/"
-  },
-  {
-    "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
-    "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/"
-  },
-  {
-    "title": "Energy Systems for the Future",
-    "summary": "Fresh technology signal.",
-    "date": "2026-12-08",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
-  },
-  {
-    "title": "The Download: The retro tech revival and AI’s communication problem",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used t",
-    "date": "2026-12-08",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
-  },
-  {
-    "title": "Why nostalgia and retro tech went mainstream this year",
-    "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by ti",
-    "date": "2026-12-08",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
-  },
-  {
-    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-    "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-    "date": "2026-12-08",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
   }
 ]
