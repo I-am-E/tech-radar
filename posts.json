@@ -1,5 +1,77 @@
 [
   {
+    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+    "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+  },
+  {
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+  },
+  {
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+  },
+  {
+    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+  },
+  {
+    "title": "Everyone's pivoting to military space—except this deep space startup",
+    "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+  },
+  {
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled tog",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many s",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptogr",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+  },
+  {
     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
     "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
     "date": "2026-12-16",
@@ -406,77 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
-  },
-  {
-    "title": "The EV transition is coming. What happens to gas stations?",
-    "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have ",
-    "date": "2026-12-11",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
-  },
-  {
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation wit",
-    "date": "2026-12-11",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
-  },
-  {
-    "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-    "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
-  },
-  {
-    "title": "Microsoft finally addresses years of complaints about Windows Search",
-    "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
-  },
-  {
-    "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-    "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
-  },
-  {
-    "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-    "summary": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/"
-  },
-  {
-    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-    "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-  },
-  {
-    "title": "Google will spin up quantum computer at MIT in 2028",
-    "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
-  },
-  {
-    "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-    "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
   }
 ]
