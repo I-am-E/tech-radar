@@ -1,5 +1,21 @@
 [
   {
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+    "date": "2026-12-16",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+  },
+  {
+    "title": "Introducing AI @ Work",
+    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed,",
+    "date": "2026-12-16",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+  },
+  {
     "title": "FDA approves unproven blood test for multiple cancers; experts wary",
     "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
     "date": "2026-12-16",
@@ -462,21 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
-  },
-  {
-    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-    "summary": "Has the sleeping giant of the US space industry finally awoken?",
-    "date": "2026-12-10",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
-  },
-  {
-    "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-    "summary": "Review calls emissions an “indisputable danger to human health.”",
-    "date": "2026-12-09",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
   }
 ]
