@@ -1,5 +1,61 @@
 [
   {
+    "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+    "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+    "date": "2026-12-17",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+  },
+  {
+    "title": "Science Corp. is making a \"living\" brain implant",
+    "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+    "date": "2026-12-17",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+  },
+  {
+    "title": "ESA member states approve 1% of funding required for human spaceflight program",
+    "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+    "date": "2026-12-17",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+  },
+  {
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "summary": "Experts explain why open models don’t work quite like open source software.",
+    "date": "2026-12-17",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+  },
+  {
+    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technol",
+    "date": "2026-12-17",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+  },
+  {
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international ",
+    "date": "2026-12-17",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to ",
+    "date": "2026-12-17",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+  },
+  {
     "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
     "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
     "date": "2026-12-16",
@@ -422,61 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-  },
-  {
-    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-    "summary": "Panos Panay hints at smart glasses and various form factors.",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-  },
-  {
-    "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-    "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
-  },
-  {
-    "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-    "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/"
-  },
-  {
-    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-  },
-  {
-    "title": "The 2027 Rivian R2 more than lives up to the hype",
-    "summary": "The electric midsize SUV goes right to the head of the pack.",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/"
-  },
-  {
-    "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-    "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-    "date": "2026-12-11",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
-  },
-  {
-    "title": "The Download: An AI doomsday forecast and the end of gas stations",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the",
-    "date": "2026-12-11",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
   }
 ]
