@@ -1,5 +1,45 @@
 [
   {
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "date": "2026-12-19",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+  },
+  {
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+    "date": "2026-12-19",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+  },
+  {
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "date": "2026-12-19",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+  },
+  {
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "date": "2026-12-19",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+  },
+  {
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+    "date": "2026-12-19",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+  },
+  {
     "title": "Foxfire is the key to this wooden necklace's green glow",
     "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
     "date": "2026-12-18",
@@ -438,45 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
-  },
-  {
-    "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-    "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
-  },
-  {
-    "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-    "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/"
-  },
-  {
-    "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-    "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/"
-  },
-  {
-    "title": "The AI clone economy",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (t",
-    "date": "2026-12-15",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-  },
-  {
-    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay",
-    "date": "2026-12-15",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
   }
 ]
