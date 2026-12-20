@@ -879,3 +879,7 @@
 - 2026-12-20T01:59:03.246980+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
 
 - 2026-12-20T08:21:27.570781+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
+
+- 2026-12-20T15:17:46.788355+00:00 — Added 1 fresh signals from public RSS feeds.
+
+- 2026-12-20T15:17:46.829975+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.

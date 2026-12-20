@@ -1,5 +1,13 @@
 [
   {
+    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+    "date": "2026-12-20",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+  },
+  {
     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
     "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
     "date": "2026-12-19",
@@ -470,13 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
-  },
-  {
-    "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-    "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
   }
 ]
