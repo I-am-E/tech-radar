@@ -1,5 +1,77 @@
 [
   {
+    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+  },
+  {
+    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+    "summary": "Developers are turning free data export into shareable cards.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
+  },
+  {
+    "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+    "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
+  },
+  {
+    "title": "When AI can outthink us, what still makes humans special?",
+    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
+  },
+  {
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+  },
+  {
+    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+    "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
+  },
+  {
+    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+    "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/"
+  },
+  {
+    "title": "We may have spotted a cluster of the Universe's first stars",
+    "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on eve",
+    "date": "2026-12-21",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+  },
+  {
     "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
     "date": "2026-12-21",
@@ -406,77 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-  },
-  {
-    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
-  },
-  {
-    "title": "Introducing AI @ Work",
-    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed,",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
-  },
-  {
-    "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-    "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
-  },
-  {
-    "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-    "summary": "Cases of the parasitic flies have tripled since the start of November.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
-  },
-  {
-    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-    "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-  },
-  {
-    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-  },
-  {
-    "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-    "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
-  },
-  {
-    "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-    "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
-  },
-  {
-    "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-    "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
   }
 ]
