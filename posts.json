@@ -1,5 +1,45 @@
 [
   {
+    "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+    "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/"
+  },
+  {
+    "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+    "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
+  },
+  {
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "date": "2026-12-21",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+  },
+  {
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power",
+    "date": "2026-12-21",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+  },
+  {
+    "title": "The six worst technologies of 2026",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies",
+    "date": "2026-12-21",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+  },
+  {
     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
     "date": "2026-12-20",
@@ -438,45 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
-  },
-  {
-    "title": "The satellite launch market is broken—how might we fix it?",
-    "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
-  },
-  {
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of th",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-  },
-  {
-    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-    "summary": "The NemesIIS fallout is still very much in play.",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-  },
-  {
-    "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-    "summary": "\"The booster is meant to land with tiny residuals.\"",
-    "date": "2026-12-15",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
   }
 ]
