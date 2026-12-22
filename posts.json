@@ -1,5 +1,37 @@
 [
   {
+    "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+    "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+    "date": "2026-12-22",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+  },
+  {
+    "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+    "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+    "date": "2026-12-22",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
+  },
+  {
+    "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+    "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+    "date": "2026-12-22",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
+  },
+  {
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top t",
+    "date": "2026-12-22",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+  },
+  {
     "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
     "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
     "date": "2026-12-22",
@@ -446,37 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-  },
-  {
-    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-  },
-  {
-    "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-    "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-  },
-  {
-    "title": "Everyone's pivoting to military space—except this deep space startup",
-    "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
-  },
-  {
-    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been",
-    "date": "2026-12-16",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
   }
 ]

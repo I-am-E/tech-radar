@@ -903,3 +903,7 @@
 - 2026-12-22T11:45:11.525048+00:00 — Added 3 fresh signals from public RSS feeds.
 
 - 2026-12-22T11:45:11.560252+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
+
+- 2026-12-22T19:27:01.785219+00:00 — Added 4 fresh signals from public RSS feeds.
+
+- 2026-12-22T19:27:01.827236+00:00 — Optimisation pass: retained 60 posts; checks passed: viewport, css, html-escaping, responsive.
