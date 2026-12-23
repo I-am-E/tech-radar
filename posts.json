@@ -1,5 +1,53 @@
 [
   {
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+  },
+  {
+    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+  },
+  {
+    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+    "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"
+  },
+  {
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "summary": "The privilege escalation flaw dates back to December 2018.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+  },
+  {
+    "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+    "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
+  },
+  {
+    "title": "Live-action Legend of Zelda gets first trailer",
+    "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+  },
+  {
     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
     "date": "2026-12-22",
@@ -430,53 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
-  },
-  {
-    "title": "Open models had a moment this year: Here's what you need to know about them.",
-    "summary": "Experts explain why open models don’t work quite like open source software.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
-  },
-  {
-    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technol",
-    "date": "2026-12-17",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
-  },
-  {
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international ",
-    "date": "2026-12-17",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-  },
-  {
-    "title": "These 10 charts show what changed in AI in 2026",
-    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to ",
-    "date": "2026-12-17",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-  },
-  {
-    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-    "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
-  },
-  {
-    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-    "date": "2026-12-16",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
   }
 ]
