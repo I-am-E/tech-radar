@@ -1,5 +1,61 @@
 [
   {
+    "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+    "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+  },
+  {
+    "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+    "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"
+  },
+  {
+    "title": "Slate starts truck production, says deliveries will start in 2026",
+    "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/"
+  },
+  {
+    "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+    "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
+  },
+  {
+    "title": "Ars Technica's top video games of 2026",
+    "summary": "Wait, were there games released this year that weren't GTA VI?",
+    "date": "2026-12-23",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
+  },
+  {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging d",
+    "date": "2026-12-23",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he",
+    "date": "2026-12-23",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
+  },
+  {
     "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
     "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
     "date": "2026-12-23",
@@ -422,61 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
-  },
-  {
-    "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-    "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/"
-  },
-  {
-    "title": "Caution: That typeface could be hazardous to your driving",
-    "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
-  },
-  {
-    "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-    "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
-  },
-  {
-    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did m",
-    "date": "2026-12-17",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
-  },
-  {
-    "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-    "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
-  },
-  {
-    "title": "Science Corp. is making a \"living\" brain implant",
-    "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
-  },
-  {
-    "title": "ESA member states approve 1% of funding required for human spaceflight program",
-    "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-    "date": "2026-12-17",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
   }
 ]
