@@ -1,5 +1,13 @@
 [
   {
+    "title": "AI is giving people an extreme case of future shock",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+    "date": "2026-12-24",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
     "title": "In Memoriam: Clint Eastwood",
     "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
     "date": "2026-12-24",
@@ -470,13 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-  },
-  {
-    "title": "Edible \"battery noodles\" used to power implants",
-    "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-    "date": "2026-12-18",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
   }
 ]
