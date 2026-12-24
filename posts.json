@@ -1,5 +1,13 @@
 [
   {
+    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+    "date": "2026-12-24",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+  },
+  {
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "summary": "Watching Earth from spacecraft to understand what living planets look like.",
     "date": "2026-12-24",
@@ -470,13 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
-  },
-  {
-    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-    "date": "2026-12-18",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
   }
 ]
