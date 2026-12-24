@@ -1,5 +1,13 @@
 [
   {
+    "title": "In Memoriam: Clint Eastwood",
+    "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+    "date": "2026-12-24",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+  },
+  {
     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
     "date": "2026-12-23",
@@ -470,13 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
-  },
-  {
-    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-    "date": "2026-12-18",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
   }
 ]
