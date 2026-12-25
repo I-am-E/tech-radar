@@ -1,5 +1,13 @@
 [
   {
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels,",
+    "date": "2026-12-25",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+  },
+  {
     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
     "date": "2026-12-24",
@@ -470,13 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
-  },
-  {
-    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-    "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-    "date": "2026-12-18",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
   }
 ]
