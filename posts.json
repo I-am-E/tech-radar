@@ -1,5 +1,13 @@
 [
   {
+    "title": "Trump's attempts to prop up coal aren't working",
+    "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+    "date": "2026-12-29",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+  },
+  {
     "title": "Scientists turned fish cells into lasers",
     "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
     "date": "2026-12-28",
@@ -470,13 +478,5 @@
     "source": "MIT Technology Review",
     "category": "AI",
     "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
-  },
-  {
-    "title": "The six worst technologies of 2026",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies",
-    "date": "2026-12-21",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
   }
 ]
