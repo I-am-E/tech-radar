@@ -1,5 +1,29 @@
 [
   {
+    "title": "Film Technica: Our top picks for the best films of 2026",
+    "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+    "date": "2026-12-29",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+  },
+  {
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alo",
+    "date": "2026-12-29",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+  },
+  {
+    "title": "Four predictions for cybersecurity in 2027",
+    "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages",
+    "date": "2026-12-29",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  },
+  {
     "title": "Trump's attempts to prop up coal aren't working",
     "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
     "date": "2026-12-29",
@@ -454,29 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/"
-  },
-  {
-    "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-    "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
-  },
-  {
-    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-  },
-  {
-    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power",
-    "date": "2026-12-21",
-    "source": "MIT Technology Review",
-    "category": "AI",
-    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   }
 ]
