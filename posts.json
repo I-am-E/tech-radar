@@ -1,5 +1,45 @@
 [
   {
+    "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+    "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+    "date": "2026-12-30",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+  },
+  {
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+    "date": "2026-12-30",
+    "source": "Ars Technica",
+    "category": "TECH",
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+  },
+  {
+    "title": "Job titles of the future: Neural implant trainer",
+    "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had impl",
+    "date": "2026-12-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+  },
+  {
+    "title": "Here are the climate highs and lows of 2026",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. Bu",
+    "date": "2026-12-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+  },
+  {
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive",
+    "date": "2026-12-30",
+    "source": "MIT Technology Review",
+    "category": "AI",
+    "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+  },
+  {
     "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
     "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
     "date": "2026-12-29",
@@ -438,45 +478,5 @@
     "source": "Ars Technica",
     "category": "TECH",
     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
-  },
-  {
-    "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-    "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
-  },
-  {
-    "title": "When AI can outthink us, what still makes humans special?",
-    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
-  },
-  {
-    "title": "Robots build solar farms as US solar power growth faces labor shortage",
-    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
-  },
-  {
-    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-    "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
-  },
-  {
-    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-    "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-    "date": "2026-12-21",
-    "source": "Ars Technica",
-    "category": "TECH",
-    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/"
   }
 ]
